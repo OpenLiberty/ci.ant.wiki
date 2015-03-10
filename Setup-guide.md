@@ -1,4 +1,4 @@
-[HOME](https://github.com/WASdev/ci.ant/wiki) \| SETUP GUIDE
+**[HOME](https://github.com/WASdev/ci.ant/wiki)** \| **SETUP GUIDE**
 
 This guide show you how to embed the ant tasks to manage Liberty server instances in your ant project.
 

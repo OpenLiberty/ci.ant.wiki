@@ -4,6 +4,6 @@ This wiki provides main information about usage of the Ant Task and documentatio
 
 ***
 
-Setup Guide | Project & Community | FAQ
------------ | ------------------- | ---
-How to embed the ant task in your ant builds | Some information to contribute with the project | Some frequently asked questions
+Setup Guide | Tasks Descriptions | Project & Community | FAQ
+----------- | ------------------ | ------------------- | ---
+How to embed the ant task in your ant builds | Information about usage of the liberty ant tasks | Some information to contribute with the project | Some frequently asked questions

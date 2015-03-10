@@ -4,6 +4,6 @@ This wiki provides main information about usage of the Ant Task and documentatio
 
 ***
 
-Setup Guide | Project & community | FAQ
+Setup Guide | Project & Community | FAQ
 ----------- | ------------------- | ---
 How to embed the ant task in your ant builds | Some information to contribute with the project | Some frequently asked questions

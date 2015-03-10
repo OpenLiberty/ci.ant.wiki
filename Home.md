@@ -4,6 +4,6 @@ This wiki provides information about usage of the Ant Task and documentation for
 
 ***
 
-[Setup Guide](https://github.com/WASdev/ci.ant/wiki/Setup-guide) | Tasks Descriptions | Project & Community | FAQ
+[Setup Guide](https://github.com/WASdev/ci.ant/wiki/Setup-guide) | Tasks | Project & Community | FAQ
 ----------- | ------------------ | ------------------- | ---
 How to embed the ant task in your ant builds | Information about usage of the liberty ant tasks | Some information to contribute with the project | Some frequently asked questions

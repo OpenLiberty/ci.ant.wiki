@@ -4,8 +4,8 @@ This guide show you how to embed the ant tasks to manage Liberty server instance
 
 Setting up the tasks involves two steps:
 
-1. Build the tasks
-1. Configure your build
+1. [Build the tasks](#step-1-build-the-tasks)
+1. [Configure your build](#step-2-configure-your-build)
 
 ## Step 1: Build the tasks
 
@@ -32,7 +32,7 @@ To use the Liberty Ant tasks in your build scripts you need to embed the jar tha
                 ...
         </project>
 
-1. Make Liberty Ant tasks available in your build script by copying **wlp-anttasks-1.1-SNAPSHOT.jar** (the generated jar from step 1) to `${ant.home}/lib` or using the typedef task
+1. Make Liberty Ant tasks available in your build script by copying **wlp-anttasks-1.1-SNAPSHOT.jar** (the generated jar from [step 1](#step-1-build-the-tasks)) to `${ant.home}/lib` or using the typedef task
 
         <typedef resource="net/wasdev/wlp/ant/antlib.xml" 
                 uri="antlib:net.wasdev.wlp.ant" 

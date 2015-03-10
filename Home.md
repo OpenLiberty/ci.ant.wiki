@@ -1,4 +1,4 @@
-Welcome to **ci.ant** project - a collection of Ant tasks for managing WebSphere Application Server Liberty Profile instances and applications.
+Welcome to **ci.ant** project - a collection of Ant tasks for managing WebSphere Application Server Liberty Profile instances.
 
 This wiki provides main information about usage of the Ant Task and documentation for developers who wants to contribute with the project.
 

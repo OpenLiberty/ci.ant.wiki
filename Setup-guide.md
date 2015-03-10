@@ -38,6 +38,8 @@ To use the Liberty Ant tasks in your build scripts you need to embed the jar tha
                 uri="antlib:net.wasdev.wlp.ant" 
                 classpath="target/wlp-anttasks.jar"/>
 
+***
+
 ## Setup is completed!
 
-Once embedded the Liberty tasks in your build script, you are ready to create or manage liberty instances! Look around in the Tasks Descriptions page to see how to use each task.
+Once embedded the Liberty tasks in your build script, you are ready to create or manage liberty instances! Take a look around in the Tasks Descriptions section to see how to use each task.
